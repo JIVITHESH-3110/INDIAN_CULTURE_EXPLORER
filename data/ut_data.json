@@ -1,0 +1,74 @@
+{
+  "Andaman and Nicobar Islands": {
+    "capital": "Sri Vijaya Puram",
+    "traditional_art": ["Nicobari Craft", "Cane and Bamboo Craft"],
+    "folk_dances": ["Nicobari Dance", "Ossuary Dance"],
+    "music": ["Traditional Nicobari Music", "Island Folk Songs"],
+    "festivals": ["Island Tourism Festival", "Subhash Mela"],
+    "cuisine": ["Fish Curry", "Coconut-based Dishes"],
+    "heritage": ["Cellular Jail", "Ross Island", "Baratang Island"]
+  },
+  "Chandigarh": {
+    "capital": "Chandigarh",
+    "traditional_art": ["Phulkari Embroidery", "Punjabi Handicrafts"],
+    "folk_dances": ["Bhangra", "Giddha"],
+    "music": ["Punjabi Folk Music", "Tumbi Music"],
+    "festivals": ["Baisakhi", "Lohri", "Chandigarh Carnival"],
+    "cuisine": ["Chole Bhature", "Sarson da Saag", "Makki di Roti"],
+    "heritage": ["Rock Garden", "Capitol Complex", "Sukhna Lake"]
+  },
+  "Dadra and Nagar Haveli and Daman and Diu": {
+    "capital": "Daman",
+    "traditional_art": ["Warli Painting", "Bamboo Craft"],
+    "folk_dances": ["Tarpa Dance", "Dhol Dance", "Mando Dance"],
+    "music": ["Tribal Folk Music", "Portuguese-influenced Folk Music"],
+    "festivals": ["Nariyal Poornima", "Tarpa Festival", "Naman Festival"],
+    "cuisine": ["Ubadiyu", "Seafood Curry", "Daman Fish Curry"],
+    "heritage": ["Moti Daman Fort", "Diu Fort", "St. Paul's Church"]
+  },
+  "Delhi": {
+    "capital": "New Delhi",
+    "traditional_art": ["Mughal Miniature Painting", "Blue Pottery", "Zardozi"],
+    "folk_dances": ["Bhangra", "Giddha", "Kathak"],
+    "music": ["Hindustani Classical Music", "Qawwali", "Sufi Music"],
+    "festivals": ["Diwali", "Eid", "Phool Walon Ki Sair", "Republic Day"],
+    "cuisine": ["Chole Bhature", "Parathas", "Chaat", "Butter Chicken"],
+    "heritage": ["Red Fort", "Qutub Minar", "Humayun's Tomb", "India Gate"]
+  },
+  "Jammu and Kashmir": {
+    "capital": "Srinagar (Summer), Jammu (Winter)",
+    "traditional_art": ["Kashmiri Papier-Mache", "Pashmina Weaving", "Kashmiri Carpets"],
+    "folk_dances": ["Rouf", "Dumhal", "Kud Dance"],
+    "music": ["Sufiana Kalam", "Chakri", "Wanvun"],
+    "festivals": ["Eid-ul-Fitr", "Navreh", "Tulip Festival"],
+    "cuisine": ["Rogan Josh", "Yakhni", "Kahwa", "Dum Aloo"],
+    "heritage": ["Mughal Gardens", "Amarnath Cave", "Mubarak Mandi Palace"]
+  },
+  "Ladakh": {
+    "capital": "Leh",
+    "traditional_art": ["Thangka Painting", "Wood Carving", "Metal Craft"],
+    "folk_dances": ["Cham Dance", "Shondol Dance", "Jabro Dance"],
+    "music": ["Buddhist Chanting", "Ladakhi Folk Music"],
+    "festivals": ["Hemis Festival", "Losar", "Dosmoche"],
+    "cuisine": ["Thukpa", "Skyu", "Momos", "Butter Tea"],
+    "heritage": ["Leh Palace", "Thiksey Monastery", "Hemis Monastery"]
+  },
+  "Lakshadweep": {
+    "capital": "Kavaratti",
+    "traditional_art": ["Coir Craft", "Coconut Shell Craft"],
+    "folk_dances": ["Lava Dance", "Kolkkali", "Parichakali"],
+    "music": ["Mappila Songs", "Traditional Island Music"],
+    "festivals": ["Eid-ul-Fitr", "Eid-ul-Adha", "Milad-un-Nabi"],
+    "cuisine": ["Tuna Curry", "Coconut Rice", "Mussels"],
+    "heritage": ["Ujra Mosque", "Kavaratti Marine Aquarium", "Minicoy Lighthouse"]
+  },
+  "Puducherry": {
+    "capital": "Puducherry",
+    "traditional_art": ["Terracotta Craft", "Kolam", "Handloom Textiles"],
+    "folk_dances": ["Garadi", "Kummi", "Kolattam"],
+    "music": ["Carnatic Music", "Tamil Folk Music"],
+    "festivals": ["Pongal", "Bastille Day", "Masi Magam", "Villianur Temple Festival"],
+    "cuisine": ["Pondicherry Fish Curry", "French Bread", "Prawn Curry"],
+    "heritage": ["French Quarter", "Aayi Mandapam", "Basilica of the Sacred Heart of Jesus"]
+  }
+}

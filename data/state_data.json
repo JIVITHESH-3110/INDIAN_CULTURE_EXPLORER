@@ -1,0 +1,254 @@
+{
+  "Andhra Pradesh": {
+    "capital": "Amaravati",
+    "traditional_art": ["Kalamkari", "Kondapalli Toys", "Leather Puppetry"],
+    "folk_dances": ["Kuchipudi", "Dhimsa", "Kolattam", "Veeranatyam"],
+    "music": ["Carnatic Music", "Burrakatha"],
+    "festivals": ["Ugadi", "Sankranti", "Tirupati Brahmotsavam", "Dasara"],
+    "cuisine": ["Pulihora", "Gongura Pachadi", "Pootharekulu", "Pesarattu"],
+    "heritage": ["Tirumala Temple", "Lepakshi Temple", "Amaravati Stupa", "Gandikota Fort"]
+  },
+  "Arunachal Pradesh": {
+    "capital": "Itanagar",
+    "traditional_art": ["Monpa Thangka Painting", "Wood Carving", "Bamboo Craft"],
+    "folk_dances": ["Bardo Chham", "Ponung", "Popir"],
+    "music": ["Adi Folk Music", "Monpa Folk Music"],
+    "festivals": ["Losar", "Solung", "Nyokum", "Dree"],
+    "cuisine": ["Thukpa", "Zan", "Pika Pila"],
+    "heritage": ["Tawang Monastery", "Ita Fort", "Malinithan"]
+  },
+  "Assam": {
+    "capital": "Dispur",
+    "traditional_art": ["Assam Silk Weaving", "Majuli Mask Making", "Cane and Bamboo Craft"],
+    "folk_dances": ["Bihu", "Bagurumba", "Bhortal"],
+    "music": ["Bihu Songs", "Borgeet", "Assamese Folk Music"],
+    "festivals": ["Rongali Bihu", "Magh Bihu", "Kati Bihu", "Ambubachi Mela"],
+    "cuisine": ["Khar", "Masor Tenga", "Pitha", "Aloo Pitika"],
+    "heritage": ["Rang Ghar", "Kamakhya Temple", "Sivasagar Monuments", "Charaideo Maidams"]
+  },
+  "Bihar": {
+    "capital": "Patna",
+    "traditional_art": ["Madhubani Painting", "Manjusha Art", "Sujini Embroidery"],
+    "folk_dances": ["Jat-Jatin", "Jhijhiya", "Bidesia"],
+    "music": ["Bhojpuri Folk Music", "Maithili Folk Songs"],
+    "festivals": ["Chhath Puja", "Sama Chakeva", "Jitiya", "Sonepur Mela"],
+    "cuisine": ["Litti Chokha", "Thekua", "Khaja", "Sattu Paratha"],
+    "heritage": ["Mahabodhi Temple", "Nalanda University Ruins", "Golghar", "Vikramshila"]
+  },
+  "Chhattisgarh": {
+    "capital": "Raipur",
+    "traditional_art": ["Bastar Dhokra Art", "Godna Art", "Terracotta Craft"],
+    "folk_dances": ["Panthi", "Raut Nacha", "Sua Nacha", "Karma"],
+    "music": ["Pandavani", "Chhattisgarhi Folk Music"],
+    "festivals": ["Bastar Dussehra", "Hareli", "Madai Festival", "Teeja"],
+    "cuisine": ["Chila", "Faraa", "Bafauri", "Bore Baasi"],
+    "heritage": ["Sirpur", "Bhoramdeo Temple", "Chitrakote Falls", "Bastar Palace"]
+  },
+  "Goa": {
+    "capital": "Panaji",
+    "traditional_art": ["Kaavi Art", "Azulejos Tiles", "Coconut Shell Craft"],
+    "folk_dances": ["Fugdi", "Dhalo", "Dekhni", "Goff"],
+    "music": ["Mando", "Dulpod", "Goan Folk Music"],
+    "festivals": ["Goa Carnival", "Shigmo", "Sao Joao", "Ganesh Chaturthi"],
+    "cuisine": ["Goan Fish Curry", "Bebinca", "Xacuti", "Prawn Balchao"],
+    "heritage": ["Basilica of Bom Jesus", "Fort Aguada", "Se Cathedral", "Chapora Fort"]
+  },
+  "Gujarat": {
+    "capital": "Gandhinagar",
+    "traditional_art": ["Bandhani", "Patola Weaving", "Rogan Art", "Mata ni Pachedi"],
+    "folk_dances": ["Garba", "Dandiya Raas", "Tippani"],
+    "music": ["Dayro", "Gujarati Folk Music", "Bhavai Music"],
+    "festivals": ["Navratri", "Uttarayan", "Rann Utsav", "Janmashtami"],
+    "cuisine": ["Dhokla", "Thepla", "Undhiyu", "Khandvi"],
+    "heritage": ["Rani ki Vav", "Somnath Temple", "Dwarkadhish Temple", "Champaner-Pavagadh"]
+  },
+  "Haryana": {
+    "capital": "Chandigarh",
+    "traditional_art": ["Phulkari", "Haryana Pottery", "Wood Craft"],
+    "folk_dances": ["Phag", "Dhamal", "Loor", "Khoria"],
+    "music": ["Ragini", "Saang", "Haryanvi Folk Music"],
+    "festivals": ["Teej", "Baisakhi", "Surajkund Mela", "Gita Jayanti"],
+    "cuisine": ["Bajra Khichdi", "Bajra Roti", "Kadhi", "Hara Dhania Cholia"],
+    "heritage": ["Kurukshetra", "Sheikh Chilli Tomb", "Surajkund", "Rakhigarhi"]
+  },
+  "Himachal Pradesh": {
+    "capital": "Shimla",
+    "traditional_art": ["Kangra Painting", "Chamba Rumal", "Kullu Shawls"],
+    "folk_dances": ["Nati", "Chham", "Kayang"],
+    "music": ["Himachali Folk Music", "Pahari Songs"],
+    "festivals": ["Kullu Dussehra", "Minjar Fair", "Losar", "Mandi Shivratri"],
+    "cuisine": ["Dham", "Siddu", "Madra", "Babru"],
+    "heritage": ["Kangra Fort", "Masroor Temples", "Hadimba Temple", "Tabo Monastery"]
+  },
+  "Jharkhand": {
+    "capital": "Ranchi",
+    "traditional_art": ["Sohrai Painting", "Khovar Painting", "Dokra Craft"],
+    "folk_dances": ["Chhau", "Jhumair", "Paika", "Santhali Dance"],
+    "music": ["Nagpuri Folk Music", "Santhali Songs"],
+    "festivals": ["Sarhul", "Karma", "Tusu Parab", "Sohrai"],
+    "cuisine": ["Dhuska", "Thekua", "Rugra", "Chilka Roti"],
+    "heritage": ["Maluti Temples", "Jagannath Temple Ranchi", "Palamu Forts", "Parasnath Hill"]
+  },
+  "Karnataka": {
+    "capital": "Bengaluru",
+    "traditional_art": ["Mysore Painting", "Chittara Art", "Kasuti Embroidery"],
+    "folk_dances": ["Yakshagana", "Dollu Kunitha", "Veeragase", "Kamsale"],
+    "music": ["Carnatic Music", "Gamaka", "Janapada Songs"],
+    "festivals": ["Mysuru Dasara", "Ugadi", "Karaga", "Makar Sankranti"],
+    "cuisine": ["Bisi Bele Bath", "Mysore Masala Dosa", "Ragi Mudde", "Dharwad Peda"],
+    "heritage": ["Hampi", "Mysore Palace", "Belur Chennakeshava Temple", "Gol Gumbaz"]
+  },
+  "Kerala": {
+    "capital": "Thiruvananthapuram",
+    "traditional_art": ["Kerala Mural Painting", "Aranmula Kannadi", "Coir Craft"],
+    "folk_dances": ["Theyyam", "Thiruvathirakali", "Oppana", "Padayani"],
+    "music": ["Sopana Sangeetham", "Chenda Melam", "Panchavadyam"],
+    "festivals": ["Onam", "Vishu", "Thrissur Pooram", "Attukal Pongala"],
+    "cuisine": ["Appam", "Puttu", "Avial", "Kerala Sadya"],
+    "heritage": ["Padmanabhaswamy Temple", "Bekal Fort", "Mattancherry Palace", "Muziris"]
+  },
+  "Madhya Pradesh": {
+    "capital": "Bhopal",
+    "traditional_art": ["Gond Painting", "Bhil Art", "Bagh Print", "Chanderi Weaving"],
+    "folk_dances": ["Matki", "Rai", "Grida", "Jawara"],
+    "music": ["Nirguni Bhajans", "Bundeli Folk Music"],
+    "festivals": ["Khajuraho Dance Festival", "Bhagoria", "Lokrang", "Tansen Music Festival"],
+    "cuisine": ["Poha", "Dal Bafla", "Bhutte ka Kees", "Mawa Bati"],
+    "heritage": ["Khajuraho Temples", "Sanchi Stupa", "Gwalior Fort", "Bhimbetka"]
+  },
+  "Maharashtra": {
+    "capital": "Mumbai",
+    "traditional_art": ["Warli Painting", "Paithani Weaving", "Kolhapuri Craft"],
+    "folk_dances": ["Lavani", "Koli Dance", "Tamasha", "Lezim"],
+    "music": ["Powada", "Abhang", "Maharashtrian Folk Music"],
+    "festivals": ["Ganesh Chaturthi", "Gudi Padwa", "Makar Sankranti", "Pandharpur Wari"],
+    "cuisine": ["Vada Pav", "Puran Poli", "Misal Pav", "Modak"],
+    "heritage": ["Ajanta Caves", "Ellora Caves", "Gateway of India", "Raigad Fort"]
+  },
+  "Manipur": {
+    "capital": "Imphal",
+    "traditional_art": ["Kauna Craft", "Longpi Pottery", "Manipuri Handloom"],
+    "folk_dances": ["Manipuri Ras Leela", "Pung Cholom", "Thang-Ta"],
+    "music": ["Nat Sankirtana", "Pena Music"],
+    "festivals": ["Yaoshang", "Lai Haraoba", "Ningol Chakouba", "Cheiraoba"],
+    "cuisine": ["Eromba", "Kangshoi", "Singju", "Chamthong"],
+    "heritage": ["Kangla Fort", "Shree Govindajee Temple", "INA Memorial", "Loktak Lake"]
+  },
+  "Meghalaya": {
+    "capital": "Shillong",
+    "traditional_art": ["Bamboo Craft", "Cane Weaving", "Khasi Weaving"],
+    "folk_dances": ["Wangala", "Shad Suk Mynsiem", "Nongkrem Dance"],
+    "music": ["Khasi Folk Music", "Garo Folk Songs"],
+    "festivals": ["Wangala Festival", "Nongkrem Dance Festival", "Behdienkhlam", "Shad Suk Mynsiem"],
+    "cuisine": ["Jadoh", "Dohneiiong", "Pumaloi", "Tungrymbai"],
+    "heritage": ["Living Root Bridges", "Nartiang Monoliths", "Mawphlang Sacred Grove", "Laitlum Canyons"]
+  },
+  "Mizoram": {
+    "capital": "Aizawl",
+    "traditional_art": ["Mizo Handloom", "Bamboo Craft", "Cane Craft"],
+    "folk_dances": ["Cheraw", "Khuallam", "Chheihlam", "Sarlamkai"],
+    "music": ["Mizo Folk Songs", "Hlado"],
+    "festivals": ["Chapchar Kut", "Mim Kut", "Pawl Kut", "Thalfavang Kut"],
+    "cuisine": ["Bai", "Sawhchiar", "Vawksa Rep", "Chhum Han"],
+    "heritage": ["Solomon's Temple", "Vangchhia Archaeological Site", "Reiek Heritage Village"]
+  },
+  "Nagaland": {
+    "capital": "Kohima",
+    "traditional_art": ["Naga Shawl Weaving", "Wood Carving", "Beadwork"],
+    "folk_dances": ["Chang Lo", "Zeliang Dance", "War Dance"],
+    "music": ["Naga Folk Music", "Tribal Folk Songs"],
+    "festivals": ["Hornbill Festival", "Moatsu", "Sekrenyi", "Aoling"],
+    "cuisine": ["Smoked Pork", "Galho", "Axone Dishes", "Bamboo Shoot Curry"],
+    "heritage": ["Kohima War Cemetery", "Kachari Ruins", "Khonoma Village", "Kisama Heritage Village"]
+  },
+  "Odisha": {
+    "capital": "Bhubaneswar",
+    "traditional_art": ["Pattachitra", "Pipili Applique", "Sambalpuri Ikat", "Palm Leaf Engraving"],
+    "folk_dances": ["Odissi", "Mayurbhanj Chhau", "Ghumura", "Gotipua"],
+    "music": ["Odissi Classical Music", "Dalkhai Songs"],
+    "festivals": ["Rath Yatra", "Raja Parba", "Nuakhai", "Durga Puja"],
+    "cuisine": ["Pakhala Bhata", "Dalma", "Chhena Poda", "Rasagola"],
+    "heritage": ["Konark Sun Temple", "Jagannath Temple", "Udayagiri Caves", "Lingaraja Temple"]
+  },
+  "Punjab": {
+    "capital": "Chandigarh",
+    "traditional_art": ["Phulkari", "Punjabi Jutti", "Wood Inlay Craft"],
+    "folk_dances": ["Bhangra", "Giddha", "Sammi", "Jhumar"],
+    "music": ["Punjabi Folk Music", "Tumbi Music", "Sufi Music"],
+    "festivals": ["Baisakhi", "Lohri", "Gurpurab", "Hola Mohalla"],
+    "cuisine": ["Makki di Roti", "Sarson da Saag", "Chole Bhature", "Amritsari Kulcha"],
+    "heritage": ["Golden Temple", "Jallianwala Bagh", "Qila Mubarak", "Anandpur Sahib"]
+  },
+  "Rajasthan": {
+    "capital": "Jaipur",
+    "traditional_art": ["Phad Painting", "Blue Pottery", "Kathputli", "Bandhani"],
+    "folk_dances": ["Ghoomar", "Kalbelia", "Bhavai", "Chari"],
+    "music": ["Maand", "Manganiyar Music", "Langa Music"],
+    "festivals": ["Gangaur", "Teej", "Pushkar Fair", "Desert Festival"],
+    "cuisine": ["Dal Baati Churma", "Gatte ki Sabzi", "Ker Sangri", "Ghewar"],
+    "heritage": ["Hawa Mahal", "Amber Fort", "Jaisalmer Fort", "Chittorgarh Fort"]
+  },
+  "Sikkim": {
+    "capital": "Gangtok",
+    "traditional_art": ["Thangka Painting", "Wood Carving", "Carpet Weaving"],
+    "folk_dances": ["Singhi Chham", "Maruni", "Tamang Selo"],
+    "music": ["Lepcha Folk Music", "Bhutia Folk Songs"],
+    "festivals": ["Losar", "Pang Lhabsol", "Saga Dawa", "Losoong"],
+    "cuisine": ["Momos", "Thukpa", "Phagshapa", "Gundruk"],
+    "heritage": ["Rumtek Monastery", "Pemayangtse Monastery", "Rabdentse Ruins", "Dubdi Monastery"]
+  },
+  "Tamil Nadu": {
+    "capital": "Chennai",
+    "traditional_art": ["Tanjore Painting", "Kolam", "Sculpture"],
+    "folk_dances": ["Karagattam", "Kummi", "Oyilattam", "Kavadi Attam", "Therukoothu"],
+    "music": ["Carnatic Music", "Nadaswaram", "Thavil"],
+    "festivals": ["Pongal", "Tamil Puthandu", "Karthigai Deepam", "Thaipusam"],
+    "cuisine": ["Idli", "Dosa", "Pongal", "Chettinad Cuisine"],
+    "heritage": ["Brihadeeswarar Temple", "Meenakshi Amman Temple", "Mahabalipuram"]
+  },
+  "Telangana": {
+    "capital": "Hyderabad",
+    "traditional_art": ["Cheriyal Scroll Painting", "Nirmal Paintings", "Pembarthi Metal Craft"],
+    "folk_dances": ["Perini Shivatandavam", "Lambadi", "Gusadi", "Dappu"],
+    "music": ["Telangana Folk Music", "Oggu Katha"],
+    "festivals": ["Bathukamma", "Bonalu", "Sammakka Saralamma Jatara", "Ugadi"],
+    "cuisine": ["Hyderabadi Biryani", "Sarva Pindi", "Sakinalu", "Jonna Rotte"],
+    "heritage": ["Charminar", "Golconda Fort", "Ramappa Temple", "Thousand Pillar Temple"]
+  },
+  "Tripura": {
+    "capital": "Agartala",
+    "traditional_art": ["Bamboo Craft", "Cane Craft", "Handloom Weaving"],
+    "folk_dances": ["Hojagiri", "Garia", "Lebang Boomani", "Bizhu"],
+    "music": ["Kokborok Folk Music", "Tripuri Folk Songs"],
+    "festivals": ["Kharchi Puja", "Garia Puja", "Ker Puja", "Durga Puja"],
+    "cuisine": ["Mui Borok", "Chakhwi", "Wahan Mosdeng", "Bangwi"],
+    "heritage": ["Ujjayanta Palace", "Neermahal", "Tripura Sundari Temple", "Unakoti"]
+  },
+  "Uttar Pradesh": {
+    "capital": "Lucknow",
+    "traditional_art": ["Chikankari", "Zardozi", "Banarasi Silk", "Sanjhi Art"],
+    "folk_dances": ["Raslila", "Charkula", "Nautanki", "Kajri"],
+    "music": ["Hindustani Classical Music", "Qawwali", "Thumri"],
+    "festivals": ["Kumbh Mela", "Holi", "Diwali", "Dev Deepawali"],
+    "cuisine": ["Awadhi Biryani", "Tunday Kebab", "Bedai", "Petha"],
+    "heritage": ["Taj Mahal", "Agra Fort", "Fatehpur Sikri", "Varanasi Ghats"]
+  },
+  "Uttarakhand": {
+    "capital": "Dehradun",
+    "traditional_art": ["Aipan Art", "Ringal Craft", "Pahari Painting"],
+    "folk_dances": ["Chholiya", "Jhora", "Langvir Nritya", "Pandav Nritya"],
+    "music": ["Garhwali Folk Music", "Kumaoni Folk Music", "Jagar"],
+    "festivals": ["Harela", "Phool Dei", "Nanda Devi Raj Jat", "Uttarayani"],
+    "cuisine": ["Kafuli", "Chainsoo", "Aloo ke Gutke", "Bal Mithai"],
+    "heritage": ["Kedarnath Temple", "Badrinath Temple", "Jageshwar Temples", "Katarmal Sun Temple"]
+  },
+  "West Bengal": {
+    "capital": "Kolkata",
+    "traditional_art": ["Kalighat Painting", "Bengal Patachitra", "Dokra Craft", "Kantha Embroidery"],
+    "folk_dances": ["Purulia Chhau", "Gambhira", "Raibenshe", "Dhali"],
+    "music": ["Baul Music", "Rabindra Sangeet", "Nazrul Geeti"],
+    "festivals": ["Durga Puja", "Poila Boishakh", "Kali Puja", "Poush Mela"],
+    "cuisine": ["Macher Jhol", "Shorshe Ilish", "Rosogolla", "Mishti Doi"],
+    "heritage": ["Victoria Memorial", "Howrah Bridge", "Bishnupur Temples", "Hazarduari Palace"]
+  }
+}
