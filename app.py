@@ -13,6 +13,37 @@ st.set_page_config(
 )
 
 st.title("Indian Culture Explorer")
+st.markdown("""
+<style>
+.stApp {
+    background: linear-gradient(
+        120deg,
+        #FFE0B2 0%,
+        #FFFFFF 50%,
+        #C8E6C9 100%
+    );
+}
+
+h1 {
+    color: #D35400;
+    text-align: center;
+    font-weight: 800;
+}
+
+h2, h3 {
+    color: #138808;
+}
+
+[data-testid="stSidebar"] {
+    background: linear-gradient(
+        180deg,
+        #ff9933,
+        #ffffff,
+        #138808
+    );
+}
+</style>
+""", unsafe_allow_html=True)
 
 st.sidebar.title("Navigation")
 
@@ -759,42 +790,75 @@ elif page == "Research Analytics":
     st.subheader("Cultural Research Analytics ")
     
 if page == "Home":
-    st.success("Welcome to India's Cultural Heritage!")
+    st.success("🇮🇳 Welcome to India's Cultural Heritage!")
+
+    st.markdown("""
+    <div style="
+        text-align:center;
+        padding:25px;
+        background:linear-gradient(120deg,#FF9933,#FFFFFF,#138808);
+        border-radius:15px;
+        margin-bottom:20px;
+    ">
+        <h1 style="color:#333333;">
+            Discover Incredible India
+        </h1>
+        <p style="font-size:18px;color:#333333;">
+            Explore the traditions, art, music and heritage
+            of India's 36 regions.
+        </p>
+    </div>
+    """, unsafe_allow_html=True)
 
     col1, col2, col3, col4 = st.columns(4)
 
     with col1:
-        st.metric("States", "28","India")
+        st.metric("States", "28", "India")
 
     with col2:
-        st.metric("Union Territories", "8","India")
+        st.metric("Union Territories", "8", "India")
 
     with col3:
-        st.metric("Cultural Categories", "5","Art, Music & More")
+        st.metric("Cultural Categories", "5", "Explore")
 
     with col4:
-        st.metric("Explore","India","One Nation")
+        st.metric("Regions", "36", "One Nation")
 
     st.markdown("---")
 
-    st.header("Discover India's Cultural Diversity")
+    st.header("🌏 Discover India's Cultural Diversity")
 
     st.write(
         """
         India is home to a remarkable variety of languages,
         traditions, art forms, music, dance, festivals and cuisines.
-        
-        Explore the different regions of India and discover 
+
+        Explore the different regions of India and discover
         the unique cultural identity of each state.
         """
     )
 
-    st.info(
+    st.markdown("## ✨ What Can You Explore?")
+
+    col1, col2 = st.columns(2)
+
+    with col1:
+        st.info("🎨 **Traditional Arts**\n\nDiscover India's beautiful paintings and crafts.")
+        st.info("💃 **Folk Dances**\n\nExplore traditional dances from different regions.")
+        st.info("🎵 **Music & Traditions**\n\nLearn about India's diverse musical heritage.")
+
+    with col2:
+        st.info("🎉 **Festivals**\n\nDiscover celebrations across India.")
+        st.info("🍛 **Traditional Cuisine**\n\nExplore famous regional foods.")
+        st.info("🏛️ **Heritage**\n\nDiscover India's historic places and monuments.")
+
+    st.success(
         "Select a destination from the navigation menu "
-        "to begin your cultural journey!"
+        "to begin your cultural journey! 🇮🇳"
     )
 
     st.markdown("---")
+    
 if page == "Explore India":
 
     st.title("Explore India's Cultural Map")
